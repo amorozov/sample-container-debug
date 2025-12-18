@@ -1,0 +1,17 @@
+build*/
+#the kdevelop stuff
+*.orig
+.kdev4
+*.kdev4
+*.user
+#the eclipse stuff
+.project
+.cproject
+.settings
+.pydevproject
+#the vim stuff
+.*.swp
+.*.kate-swp
+# Clang / VSCode stuff
+.vscode/
+.cache/
